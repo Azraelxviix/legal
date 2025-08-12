@@ -1,0 +1,32 @@
+# Git / Version Control
+.git
+.gitignore
+
+# Docker
+Dockerfile
+.dockerignore
+
+# Python virtual environments
+.venv
+env
+venv
+
+# Python caches and bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# IDE and editor configuration
+.idea/
+.vscode/
+
+# Local configuration and secret files
+.env
+
+# Build artifacts and logs
+*.log
+build/
+dist/
